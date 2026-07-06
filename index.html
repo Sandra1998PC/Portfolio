@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid ps-5 pe-5 d-flex justify-content-between">
+                <div>
+                    <a class="navbar-brand fs-2 text-uppercase" href="#">Sandra P C</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experience">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#education">Education</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#myProjects">My Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section id="home" class="d-flex">
+        <div class="container homeCards">
+            <div class="text-start text-light mt-5">
+                <h1 class="display-4 ps-5">Welcome to My Portfolio</h1>
+                <p class="lead  ps-5">Discover my projects, skills, and experience.</p>
+                <a href="#contact" class="btn btn-primary btn-lg  ms-5">Get in Touch</a>
+            </div>
+            <div class="pt-5 pb-5 w-75 d-flex ms-5">
+                <div class="profileCard w-100 mx-auto p-4 rounded shadow bg-light">
+                    <div class="homeCard align-items-center">
+                        <div>
+                            <h2 class="mb-4">Sandra P C</h2>
+                            <p>Web Developer</p>
+                        </div>
+                        <div class="d-flex justify-content-end">
+                            <img src="./profile.jpg" alt="Profile Picture" class="rounded-circle" width="200"
+                                height="150">
+                        </div>
+                    </div>
+                    <div class="homeCard">
+                        <div>
+                            <p class="mt-5">Email: sandrapctla@gmail.com <br>
+                                Phone: +123 456 7890 <br>
+                                Location: City, Country <br>
+                                Address: 123 Main Street, City, Country</p>
+                        </div>
+                        <div class="d-flex justify-content-end align-items-end pe-5">
+                            <div class="profileIcon"><i class="fa-brands fa-facebook"></i></div>
+                            <div class="profileIcon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div class="profileIcon"><i class="fa-brands fa-whatsapp"></i></div>
+                            <div class="profileIcon"><i class="fa-brands fa-instagram"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="experience">
+        <div class="expCard bg-white text-black pb-5">
+            <div class="container mt-3">
+                <h2 class="ps-3">Experience</h2>
+                <div class="hr ms-3"></div>
+                <div class="mt-4 ms-3 border rounded shadow hover-shadow p-3 w-50">
+                    <h6>Junior software engineer</h6>
+                    <h6>Geojit Technologies Pvt Ltd.</h6>
+                    <h6 class="exp">2022-2024</h6>
+
+                    <p class="text-justify py-5">
+                        Developed and maintained the SPICE web application used by all Geojit branches across India,
+                        leveraging
+                        Angular, TypeScript, and SQL.Contributed to the Geojit Backoffice desktop application,
+                        optimizing SQL queries to enhance data processing
+                        speed.Collaborated with cross-functional teams using Agile methodologies, ensuring timely
+                        delivery of high-quality
+                        software solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-center mt-5">
+            <a href="" class="btn bg-transparent border-white text-white dBtn"> Download My Resume</a>
+        </div>
+    </section>
+    <section id="education">
+        <div class=" bg-white text-black pb-5 px-5">
+            <h2 class="ps-3 pt-3">Education</h2>
+            <div class="hr ms-3"></div>
+            <div class="eduCards">
+                <div class="eduCard mt-4 ms-3 border rounded shadow hover-shadow p-3 w-100">
+                    <h5>Bachelor of Technology in Computer Science and Engineering.</h5>
+                    <h6>Sreepathy Institute of Management and Technology</h6>
+                    <h6>CGPA : 6.64</h6>
+                    <h6 class="exp">2015-2019</h6>
+                </div>
+                <div class="eduCard mt-4 ms-3 border rounded shadow hover-shadow p-3 w-100">
+                    <h5>Plus Two</h5>
+                    <h6>GHSS, Mezhathur</h6>
+                    <h6>Percentage : 80.5</h6>
+                    <h6 class="exp">2013-2015</h6>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section id="skills">
+        <div class="skillOverview">
+            <div class="px-5 d-flex flex-column justify-content-center align-items-center">
+                <h2 class="pt-5">Skills Overview</h2>
+                <div class="hr ms-3"></div>
+                <p class="px-5 py-3 w-75">
+                    I have a strong foundation in modern web development, combining frontend technologies with
+                    programming
+                    languages and development tools. My experience includes building responsive user interfaces, working
+                    with databases, and following structured development methodologies like Agile. I am also comfortable
+                    using version control systems and development environments to manage and deliver efficient
+                    solutions.
+                </p>
+            </div>
+        </div>
+        <div>
+            <div class="container overviewCards px-5 my-5">
+                <div class="px-3 pb-3 overviewCard border rounded shadow">
+                    <h5 class="text-center"><strong>Frontend</strong></h5>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>TypeScript</li>
+                        <li>Angular</li>
+                        <li>Bootstrap</li>
+                        <li>Ant Design (AntD)</li>
+                    </ul>
+                    <div class="overviewSymbol">
+                        <img src="./frontend.png" alt="Frontend" width="75px" height="75px">
+                    </div>
+                </div>
+                <div class="px-3 pb-3 overviewCard  border rounded shadow">
+                    <h5 class="text-center"><strong>Backend</strong></h5>
+                    <ul>
+                        <li>Python</li>
+                        <li>SQL</li>
+                    </ul>
+                    <div class="overviewSymbol">
+                        <img src="./backend.png" alt="Frontend" width="75px" height="75px">
+                    </div>
+                </div>
+                <div class="px-3 pb-3 overviewCard  border rounded shadow">
+                    <h5 class="text-center"><strong>Others</strong></h5>
+                    <ul>
+                        <li>VS Code</li>
+                        <li>Microsoft SQL Server Management Studio</li>
+                        <li>LaTeX</li>
+                        <li>GitHub</li>
+                        <li>TortoiseSVN</li>
+                        <li>Azure DevOps</li>
+                        <li>Agile Methodology</li>
+                    </ul>
+                    <div class="overviewSymbol">
+                        <img src="./other.png" alt="Frontend" width="75px" height="75px">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="stickyImage">
+    </section>
+    <section id="myProjects" class="content">
+        <div class="container d-flex flex-column justify-content-center align-items-center">
+            <h2 class="pt-5">My Projects</h2>
+            <div class="hr"></div>
+            <div class="projectCards my-5">
+                <div class="projectCard border rounded shadow px-5 pt-5">
+                    <h6><strong>SPICE</strong></h6>
+                    <h6>Geojit Technologies Pvt Ltd.</h6>
+                    <h6 class="exp">2022-2024</h6>
+
+                    <p class="text-justify py-5">
+                        Built dynamic, reusable components using Angular and TypeScript, reducing development time for
+                        new features.
+                        Integrated SQL-based data pipelines to ensure seamless retrieval and storage of financial data.
+                    </p>
+                </div>
+                <div class="projectCard border rounded shadow px-5 pt-5">
+                    <h6><strong>Geojit Backoffice</strong></h6>
+                    <h6>Geojit Technologies Pvt Ltd.</h6>
+                    <h6 class="exp">2022-2024</h6>
+
+                    <p class="text-justify py-5">
+                        Optimized SQL queries, improving data processing efficiency.
+                        Conducted rigorous testing to ensure application stability and reliability.
+
+                    </p>
+                </div>
+                <div class="projectCard border rounded shadow px-5 pt-5">
+                    <h6><strong>Geojit.net</strong></h6>
+                    <h6>Geojit Technologies Pvt Ltd.</h6>
+                    <h6 class="exp">2022-2024</h6>
+
+                    <p class="text-justify py-5">
+                        Optimized SQL queries, improving data processing efficiency.
+                        Conducted rigorous testing to ensure application stability and reliability.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-center"><div class="hr2"></div></div>
+    </section>
+    <section id="contact" class="content">
+        <div class="container p-5 d-flex flex-column justify-content-center align-items-center">
+            <h6>Contact</h6>
+            <h2>Get in Touch</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, praesentium.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, praesentium.
+            </p>
+        </div>
+        <div class="container px-5">
+            <div class="container py-5">
+                <form>
+
+                    <!-- Name -->
+                    <div class="mb-4 formItem">
+                        <label class="form-label fw-bold">NAME</label>
+                        <input type="text" class="form-control rounded border-0">
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-4 formItem">
+                        <label class="form-label fw-bold">EMAIL ADDRESS</label>
+                        <input type="email" class="form-control rounded border-0">
+                    </div>
+
+                    <!-- Message -->
+                    <div class="mb-4 formItem">
+                        <label class="form-label fw-bold">MESSAGE</label>
+                        <textarea class="form-control rounded border-0" rows="4"></textarea>
+                    </div>
+
+                    <!-- Submit -->
+                    <div class="text-end">
+                        <button type="submit" class="submit-btn rounded">SUBMIT</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer id="footer">
+        <div class="p-5 footerCards">
+            <div class="container p-5 d-flex flex-column justify-content-top text-center align-items-center">
+                <h4>Sandra P C</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quod qui possimus amet tempora molestias
+                    beatae asperiores dolorum, dicta tempore debitis!</p>
+                <div class="d-flex justify-content-end align-items-end pe-5">
+                    <div class="profileIcon"><i class="fa-brands fa-facebook"></i></div>
+                    <div class="profileIcon"><i class="fa-brands fa-linkedin-in"></i></div>
+                    <div class="profileIcon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="profileIcon"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+            </div>
+            <div>
+                <div class="container py-5">
+                    <form>
+
+                        <!-- Name -->
+                        <div class="mb-4 formItemFooter">
+                            <label class="form-label fw-bold">NAME</label>
+                            <input type="text" class="form-control bg-transparent rounded border-0">
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-4 formItemFooter">
+                            <label class="form-label fw-bold">EMAIL ADDRESS</label>
+                            <input type="email" class="form-control bg-transparent rounded border-0">
+                        </div>
+
+                        <!-- Message -->
+                        <div class="mb-4 formItemFooter">
+                            <label class="form-label fw-bold">MESSAGE</label>
+                            <textarea class="form-control bg-transparent rounded border-0" rows="4"></textarea>
+                        </div>
+
+                        <!-- Submit -->
+                        <div class="text-end">
+                            <button type="submit" class="submit-btn rounded">SUBMIT</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

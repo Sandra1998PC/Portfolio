@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --main_color: rgb(57, 14, 97);
+    --bg: rgb(9, 0, 51);
+}
+
+#home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.532)), url(./bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+}
+
+.homeCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+}
+
+.homeCard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+#profile {
+    background-color: gray;
+}
+
+.profileCard {
+    border-top: 10px solid var(--bg);
+    transform: scaleY(0);
+    transform-origin: top;
+    animation: expandCard 1.2s ease forwards;
+}
+
+@keyframes expandCard {
+    to {
+        transform: scaleY(1);
+    }
+}
+
+.profileIcon i {
+    font-size: 25px;
+}
+
+#experience {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.568)), url(./bg2.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+}
+
+.hr {
+    background-color: var(--main_color);
+    width: 10%;
+    height: 5px;
+}
+
+.exp {
+    color: var(--main_color);
+}
+
+.expCard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+}
+
+.expCard p {
+    text-align: justify;
+}
+
+.dBtn:hover {
+    background-color: black !important;
+}
+
+#education {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.148)), url(./bg3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+    height: 80vh;
+}
+
+.hover-shadow {
+    translate: all 0.3s;
+}
+
+.hover-shadow:hover {
+    box-shadow: 0 0.5rem 1rem;
+    transform: translateY(-5px)
+}
+
+.eduCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.skillOverview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.skillOverview p {
+    text-align: justify;
+}
+
+.overviewCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.overviewCard {
+    padding-top: 40px;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.overviewCard:hover {
+    transform: scale(1.05);
+}
+
+.overviewSymbol {
+    width: 75px;
+    height: 75px;
+    background-color: var(--main_color);
+    border-radius: 50%;
+    position: absolute;
+    top: -40px;
+    left: 40%;
+    box-shadow: 1px 0.5px 0.5px 0;
+    transition: transform 0.3s;
+}
+
+.overviewSymbol:hover {
+    transform: translateY(3px);
+}
+
+#stickyImage {
+    width: 100%;
+    height: 50vh;
+    background-image: url(./stickyimage.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: sticky;
+    top: 0;
+    z-index: -1;
+}
+
+.content {
+    background-color: white;
+    position: relative;
+    z-index: 100;
+}
+
+input:focus {
+    border: 0;
+}
+
+.projectCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 30px;
+}
+
+.projectCard {
+    transition: transform 0.3s
+}
+
+.projectCard:hover {
+    transform: scale(1.05);
+}
+
+.form-control {
+    border: none;
+    border-bottom: 2px solid #000;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.form-control:focus {
+    /* border-color: #000; */
+    border: 0;
+    box-shadow: none;
+}
+
+textarea.form-control {
+    resize: none;
+}
+
+.formItem {
+    border-bottom: 2px solid black;
+}
+
+.submit-btn {
+    background-color: var(--main_color);
+    color: white;
+    padding: 10px 25px;
+}
+
+.submit-btn:hover {
+    background-color: rgb(74, 30, 116);
+}
+
+#footer {
+    background-color: var(--bg);
+    color: white;
+}
+
+.footerCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+}
+
+
+
+.formItemFooter {
+    border-bottom: 2px solid White;
+}
+
+.hr2 {
+    background-color: var(--main_color);
+    width: 80%;
+    height: 5px;
+}
